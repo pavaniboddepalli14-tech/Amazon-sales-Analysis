@@ -22,4 +22,4 @@ Interactive Amazon Sales Performance Dashboard built using Microsoft Power BI.
 1. Download the .pbix file
 2. Open in Power BI Desktop
 3. Explore with Year filter
-![Dashboard](Screenshot 2026-12-03 200905.png)
+![Dashboard](Screenshot%202026-12-03%20200905.png)
